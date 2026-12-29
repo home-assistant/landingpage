@@ -17,7 +17,7 @@ workflows:
         - 'brpaz/hadolint-action@v1.5.0'
     '.github/workflows/release-drafter.yml':
         - 'actions/checkout@v7'
-        - 'release-drafter/release-drafter@v7.10.0'
+        - 'release-drafter/release-drafter@v8.1.0'
     '.github/workflows/update_frontend.yml':
         - 'abatilo/release-info-action@v1.3.3'
         - 'actions/checkout@v7'
@@ -90,9 +90,9 @@ dependencies:
         commit: 'sha1-3ffccacd46053766916f087ce41d627c0b8cf2d1'
         owner_id: 18365890
         repo_id: 197176365
-    'release-drafter/release-drafter@v7.10.0':
-        ref: 'v7.10.0'
-        commit: 'sha1-978bb0b30c5ee8cdd332ced253758157150d43f0'
+    'release-drafter/release-drafter@v8.1.0':
+        ref: 'v8.1.0'
+        commit: 'sha1-a8c0645c9a394340fc4c35b945a4c5d227fd82da'
         owner_id: 58292376
         repo_id: 139022359
     'robinraju/release-downloader@v1':
